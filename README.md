@@ -1,4 +1,3 @@
-# Logify-working
 # 🚚 LOGINEX — AI-Powered Logistics & Parcel Delivery Optimization System
 
 > Final Year Project | Bachelor of Science in Computer Science  
